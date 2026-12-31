@@ -6,6 +6,10 @@ A free, open-source scanner for FiveM servers that looks for backdoors and other
 
 It works on any server: ESX, QBCore, Qbox, vRP, your own framework or none at all. It has no dependencies and does not need a database.
 
+[![Watch the video](docs/video.jpg)](https://www.youtube.com/watch?v=PzfwjC6_yMg)
+
+[Watch the video on YouTube](https://www.youtube.com/watch?v=PzfwjC6_yMg)
+
 ![The report: overall score, what changed since the last scan and every warning](docs/report.png)
 
 | | |
@@ -311,7 +315,7 @@ A rule is only useful if people can act on it: say what is wrong and what to do 
 node tests/run.js
 ```
 
-No dependencies here either. To see the panel in a browser without the game:
+The tests come with the repository, not with the release download. No dependencies here either. To see the panel in a browser without the game:
 
 ```
 node tests/panel/serve.js C:\server\resources

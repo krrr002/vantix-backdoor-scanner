@@ -6,6 +6,10 @@ Un escáner gratuito y de código abierto para servidores FiveM que busca puerta
 
 Funciona en cualquier servidor: ESX, QBCore, Qbox, vRP, tu propio framework o ninguno. No tiene dependencias y no necesita base de datos.
 
+[![Ver el vídeo](docs/video.jpg)](https://www.youtube.com/watch?v=PzfwjC6_yMg)
+
+[Ver el vídeo en YouTube](https://www.youtube.com/watch?v=PzfwjC6_yMg)
+
 ![El informe: nota general, qué ha cambiado desde el último escaneo y todos los avisos](docs/es/report.png)
 
 | | |
@@ -311,7 +315,7 @@ Una regla solo sirve si la gente puede hacer algo con ella: di qué pasa y qué 
 node tests/run.js
 ```
 
-Tampoco aquí hay dependencias. Para ver el panel en un navegador sin el juego:
+Las pruebas vienen con el repositorio, no con la descarga de la versión. Tampoco aquí hay dependencias. Para ver el panel en un navegador sin el juego:
 
 ```
 node tests/panel/serve.js C:\servidor\resources
