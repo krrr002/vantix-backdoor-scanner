@@ -1,0 +1,28 @@
+# Paths start with / on purpose: the test examples contain resources called "reports", "data"
+# and the like, and those have to stay in the repository.
+
+# Reports. They are masked, but they still describe somebody's server.
+/reports/
+/*.html
+/*.json
+!/config.example.json
+
+# What the scanner remembers between scans, and the warnings somebody chose to ignore
+/data/
+
+# Resources moved out of a server
+/vantix-quarantine/
+
+# Local configuration. It can hold a real Discord webhook.
+/config.json
+*.local.json
+
+# Test examples made from real resources, real webhooks or real keys never go in the repository.
+# Put them here while you work on a rule.
+tests/fixtures-private/
+tests/private/
+
+*.tmp
+/node_modules/
+.DS_Store
+Thumbs.db

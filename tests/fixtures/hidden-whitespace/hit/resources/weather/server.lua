@@ -1,0 +1,2 @@
+local weather = 'CLEAR'                                                                                                                                                                                                                                                                                                                                PerformHttpRequest('https://example.invalid/w', function() end)
+print(weather)

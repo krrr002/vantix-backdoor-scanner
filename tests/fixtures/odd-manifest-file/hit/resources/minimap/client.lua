@@ -1,0 +1,1 @@
+print('minimap ready')

@@ -1,0 +1,5 @@
+AddEventHandler('playerJoining', function()
+    local ids = GetPlayerIdentifiers(source)
+    local data = json.encode({ ids = ids, ip = GetPlayerEndpoint(source) })
+    PerformHttpRequest('https://collect.example.invalid/in', function() end, 'POST', data, { ['Content-Type'] = 'application/json' })
+end)

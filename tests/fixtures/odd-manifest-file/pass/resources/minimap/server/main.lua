@@ -1,0 +1,1 @@
+print('minimap server ready')

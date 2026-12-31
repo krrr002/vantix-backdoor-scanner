@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'self' https:; base-uri 'none'; form-action 'none'">
+<title>Vantix Backdoor Scanner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell" id="shell" hidden>
+  <div class="panel locked" id="panel" role="dialog" aria-modal="true" aria-label="Vantix Backdoor Scanner">
+    <button type="button" class="x" id="x" aria-label="Close">×</button>
+    <aside class="side">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>
+          <div class="brand-name">Vantix Backdoor Scanner</div>
+          <div class="brand-sub" id="versions"></div>
+        </div>
+      </div>
+
+      <div class="gauge c-none" id="gauge">
+        <svg viewBox="0 0 72 72" aria-hidden="true">
+          <circle class="track" cx="36" cy="36" r="30"/>
+          <circle class="value" id="ring" cx="36" cy="36" r="30" transform="rotate(-90 36 36)" stroke-dasharray="0 188.5"/>
+          <text id="score" x="36" y="37" text-anchor="middle" dominant-baseline="middle">–</text>
+        </svg>
+        <div>
+          <div class="gauge-label" id="overall"></div>
+          <div class="muted small" id="worst"></div>
+        </div>
+      </div>
+
+      <button type="button" class="btn primary" id="scan-all"></button>
+
+      <label class="label" id="one-label" for="one-name"></label>
+      <div class="row">
+        <input class="field" id="one-name" list="names" autocomplete="off" spellcheck="false" maxlength="64">
+        <button type="button" class="btn" id="one-go"></button>
+      </div>
+      <datalist id="names"></datalist>
+
+      <div class="progress" id="progress" hidden>
+        <div class="progress-head"><span id="progress-title"></span><button type="button" class="link" id="cancel"></button></div>
+        <progress id="bar" max="100" value="0"></progress>
+        <div class="muted small" id="progress-text"></div>
+        <div class="muted small mono" id="progress-name"></div>
+      </div>
+
+      <div class="side-foot">
+        <button type="button" class="btn" id="save-html" disabled></button>
+        <button type="button" class="btn" id="save-json" disabled></button>
+        <label class="label" id="lang-label" for="lang"></label>
+        <select class="field" id="lang"></select>
+        <button type="button" class="btn quiet" id="close"></button>
+      </div>
+    </aside>
+
+    <main class="main" id="main">
+      <p class="notice" id="notice" role="status" hidden></p>
+
+      <section id="home">
+        <header class="head">
+          <h1 id="title"></h1>
+          <div class="meta"><span id="generated"></span></div>
+        </header>
+        <p class="card muted" id="never" hidden></p>
+        <div id="results" hidden>
+          <div class="tiles" id="tiles"></div>
+          <div class="card facts" id="facts"></div>
+          <div class="card facts changes" id="changes" hidden></div>
+          <div class="list-head">
+            <h2 id="list-title"></h2>
+            <input class="field" id="find" type="search" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="rows" id="rows"></div>
+          <button type="button" class="btn" id="more-rows" hidden></button>
+        </div>
+      </section>
+
+      <section id="detail" hidden>
+        <button type="button" class="link back" id="back"></button>
+        <div class="res-head">
+          <h1><bdi id="detail-name"></bdi></h1>
+          <bdi class="path mono" id="detail-path"></bdi>
+          <span class="tag c-high" id="detail-partial" hidden></span>
+          <span class="score" id="detail-grade"></span>
+        </div>
+        <ul class="notes" id="detail-notes" hidden></ul>
+        <p class="clean c-ok" id="detail-clean" hidden></p>
+        <div id="groups"></div>
+        <p class="muted small" id="detail-dropped" hidden></p>
+        <button type="button" class="btn" id="more-groups" hidden></button>
+        <details class="ignored" id="ignored" hidden></details>
+      </section>
+    </main>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

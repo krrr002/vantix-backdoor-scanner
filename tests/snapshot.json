@@ -1,0 +1,396 @@
+{
+  "catalog": "2026.12.1",
+  "cases": {
+    "remote-code/hit": {
+      "scores": [
+        "updater 60"
+      ],
+      "findings": [
+        "remote-code  critical/certain  updater  server.lua:4  x1"
+      ]
+    },
+    "remote-code/pass": {
+      "scores": [
+        "updater 100"
+      ],
+      "findings": []
+    },
+    "dynamic-code/hit": {
+      "scores": [
+        "startup 97"
+      ],
+      "findings": [
+        "dynamic-code  medium/review  startup  server.lua:3  x1"
+      ]
+    },
+    "dynamic-code/pass": {
+      "scores": [
+        "startup 100"
+      ],
+      "findings": []
+    },
+    "hidden-string/hit": {
+      "scores": [
+        "helper 86"
+      ],
+      "findings": [
+        "hidden-string  high/likely  helper  server.lua:1  x2"
+      ]
+    },
+    "hidden-string/pass": {
+      "scores": [
+        "helper 100"
+      ],
+      "findings": []
+    },
+    "system-command/hit": {
+      "scores": [
+        "tools 60"
+      ],
+      "findings": [
+        "system-command  critical/certain  tools  server.lua:3  x1"
+      ]
+    },
+    "system-command/pass": {
+      "scores": [
+        "tools 100"
+      ],
+      "findings": []
+    },
+    "foreign-write/hit": {
+      "scores": [
+        "theme 80"
+      ],
+      "findings": [
+        "foreign-write  high/certain  theme  server.lua:2  x1"
+      ]
+    },
+    "foreign-write/pass": {
+      "scores": [
+        "theme 100"
+      ],
+      "findings": []
+    },
+    "odd-manifest-file/hit": {
+      "scores": [
+        "minimap 86"
+      ],
+      "findings": [
+        "odd-manifest-file  high/likely  minimap  fxmanifest.lua:5  x1"
+      ]
+    },
+    "odd-manifest-file/pass": {
+      "scores": [
+        "minimap 100"
+      ],
+      "findings": []
+    },
+    "disguised-file/hit": {
+      "scores": [
+        "loading 86"
+      ],
+      "findings": [
+        "disguised-file  high/likely  loading  html/logo.png:1  x1"
+      ]
+    },
+    "disguised-file/pass": {
+      "scores": [
+        "loading 100"
+      ],
+      "findings": []
+    },
+    "hidden-whitespace/hit": {
+      "scores": [
+        "weather 86"
+      ],
+      "findings": [
+        "hidden-whitespace  high/likely  weather  server.lua:1  x1"
+      ]
+    },
+    "hidden-whitespace/pass": {
+      "scores": [
+        "weather 100"
+      ],
+      "findings": []
+    },
+    "long-line/hit": {
+      "scores": [
+        "garage 97"
+      ],
+      "findings": [
+        "long-line  medium/review  garage  server.lua:2  x1"
+      ]
+    },
+    "long-line/pass": {
+      "scores": [
+        "garage 100"
+      ],
+      "findings": []
+    },
+    "http-exfiltration/hit": {
+      "scores": [
+        "stats 86"
+      ],
+      "findings": [
+        "http-exfiltration  high/likely  stats  server.lua:4  x1"
+      ]
+    },
+    "http-exfiltration/pass": {
+      "scores": [
+        "stats 100"
+      ],
+      "findings": []
+    },
+    "http-handler/hit": {
+      "scores": [
+        "status 97"
+      ],
+      "findings": [
+        "http-handler  medium/review  status  server.lua:1  x1"
+      ]
+    },
+    "http-handler/pass": {
+      "scores": [
+        "status 100"
+      ],
+      "findings": []
+    },
+    "resource-control/hit": {
+      "scores": [
+        "perms 99"
+      ],
+      "findings": [
+        "resource-control  low/review  perms  server.lua:4  x1"
+      ]
+    },
+    "resource-control/pass": {
+      "scores": [
+        "perms 100"
+      ],
+      "findings": []
+    },
+    "kvp-write/hit": {
+      "scores": [
+        "cache 94"
+      ],
+      "findings": [
+        "kvp-write  medium/review  cache  server.lua:2  x1",
+        "dynamic-code  medium/review  cache  server.lua:6  x1"
+      ]
+    },
+    "kvp-write/pass": {
+      "scores": [
+        "cache 100"
+      ],
+      "findings": []
+    },
+    "unsafe-event/hit": {
+      "scores": [
+        "shop 60"
+      ],
+      "findings": [
+        "unsafe-event  critical/certain  shop  server.lua:4  x2"
+      ]
+    },
+    "unsafe-event/pass": {
+      "scores": [
+        "shop 100"
+      ],
+      "findings": []
+    },
+    "open-command/hit": {
+      "scores": [
+        "admin 86"
+      ],
+      "findings": [
+        "open-command  high/likely  admin  server.lua:1  x1"
+      ]
+    },
+    "open-command/pass": {
+      "scores": [
+        "admin 100"
+      ],
+      "findings": []
+    },
+    "sql-concat/hit": {
+      "scores": [
+        "profiles 60"
+      ],
+      "findings": [
+        "sql-concat  critical/certain  profiles  server.lua:3  x1"
+      ]
+    },
+    "sql-concat/pass": {
+      "scores": [
+        "profiles 100"
+      ],
+      "findings": []
+    },
+    "client-secret/hit": {
+      "scores": [
+        "reports 80"
+      ],
+      "findings": [
+        "client-secret  high/certain  reports  client.lua:1  x1"
+      ]
+    },
+    "client-secret/pass": {
+      "scores": [
+        "reports 100"
+      ],
+      "findings": []
+    },
+    "sensitive-convar/hit": {
+      "scores": [
+        "info 86"
+      ],
+      "findings": [
+        "sensitive-convar  high/likely  info  server.lua:1  x1"
+      ]
+    },
+    "sensitive-convar/pass": {
+      "scores": [
+        "info 100"
+      ],
+      "findings": []
+    },
+    "cfg-unsafe-permission/hit": {
+      "scores": [
+        "server.cfg 92",
+        "hello 100"
+      ],
+      "findings": [
+        "cfg-unsafe-permission  medium/certain  server.cfg  server.cfg:6  x1"
+      ]
+    },
+    "cfg-unsafe-permission/pass": {
+      "scores": [
+        "server.cfg 100",
+        "hello 100"
+      ],
+      "findings": []
+    },
+    "cfg-permissions/hit": {
+      "scores": [
+        "server.cfg 99",
+        "hello 100"
+      ],
+      "findings": [
+        "cfg-permissions  low/review  server.cfg  server.cfg:6  x2"
+      ]
+    },
+    "cfg-permissions/pass": {
+      "scores": [
+        "server.cfg 100",
+        "hello 100"
+      ],
+      "findings": []
+    },
+    "loop-no-wait/hit": {
+      "scores": [
+        "watch 86"
+      ],
+      "findings": [
+        "loop-no-wait  high/likely  watch  server.lua:4  x1"
+      ]
+    },
+    "loop-no-wait/pass": {
+      "scores": [
+        "watch 100"
+      ],
+      "findings": []
+    },
+    "loop-wait-zero/hit": {
+      "scores": [
+        "health 97"
+      ],
+      "findings": [
+        "loop-wait-zero  medium/review  health  client.lua:4  x1"
+      ]
+    },
+    "loop-wait-zero/pass": {
+      "scores": [
+        "health 100"
+      ],
+      "findings": []
+    },
+    "old-manifest/hit": {
+      "scores": [
+        "legacy 96"
+      ],
+      "findings": [
+        "deprecated-api  low/certain  legacy  __resource.lua:1  x1",
+        "old-manifest  low/certain  legacy  __resource.lua:1  x1"
+      ]
+    },
+    "old-manifest/pass": {
+      "scores": [
+        "legacy 100"
+      ],
+      "findings": []
+    },
+    "deprecated-api/hit": {
+      "scores": [
+        "scope 98"
+      ],
+      "findings": [
+        "deprecated-api  low/certain  scope  server.lua:2  x1"
+      ]
+    },
+    "deprecated-api/pass": {
+      "scores": [
+        "scope 100"
+      ],
+      "findings": []
+    },
+    "missing-dependency/hit": {
+      "scores": [
+        "bank 92"
+      ],
+      "findings": [
+        "missing-dependency  medium/certain  bank  fxmanifest.lua:5  x1"
+      ]
+    },
+    "missing-dependency/pass": {
+      "scores": [
+        "bank 100",
+        "oxmysql 100"
+      ],
+      "findings": []
+    },
+    "duplicate-resource/hit": {
+      "scores": [
+        "garage 92",
+        "garage 92"
+      ],
+      "findings": [
+        "duplicate-resource  medium/certain  garage  fxmanifest.lua:0  x1",
+        "duplicate-resource  medium/certain  garage  fxmanifest.lua:0  x1"
+      ]
+    },
+    "duplicate-resource/pass": {
+      "scores": [
+        "garage 100",
+        "garage_boats 100"
+      ],
+      "findings": []
+    },
+    "cfg-missing-resource/hit": {
+      "scores": [
+        "server.cfg 92",
+        "hello 100"
+      ],
+      "findings": [
+        "cfg-missing-resource  medium/certain  server.cfg  server.cfg:6  x1"
+      ]
+    },
+    "cfg-missing-resource/pass": {
+      "scores": [
+        "server.cfg 100",
+        "world 100",
+        "hello 100"
+      ],
+      "findings": []
+    }
+  }
+}

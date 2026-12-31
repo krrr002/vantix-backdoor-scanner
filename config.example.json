@@ -1,0 +1,25 @@
+{
+  "lang": "en",
+  "failOn": "high",
+  "ignore": [],
+  "scanSelf": false,
+  "scanSystem": false,
+  "serverCfg": null,
+  "txData": null,
+  "knownHosts": [],
+  "history": true,
+  "dataDir": null,
+  "quarantineDir": null,
+  "webhook": {
+    "enabled": false,
+    "url": ""
+  },
+  "limits": {
+    "maxFileBytes": 2097152,
+    "maxFiles": 20000,
+    "maxDepth": 8,
+    "fileBudgetMs": 150,
+    "scanBudgetMs": 600000,
+    "maxFindings": 100
+  }
+}
